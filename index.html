@@ -1,1 +1,297 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c0c10">
+
+    <title>Aiden's Animal Sniper™</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            background:
+                radial-gradient(ellipse at top, #291747, #101017 55%, #09090d);
+            color: #f5f3fa;
+            font-family: Inter, Arial, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 780px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            color: #aaa6b8;
+            font-size: 13px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo {
+            display: grid;
+            place-items: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 11px;
+            background: #241735;
+            border: 1px solid #60418c;
+            color: #c7a5ff;
+        }
+
+        .version {
+            padding: 6px 12px;
+            border: 1px solid #49365f;
+            border-radius: 50px;
+            background: #21182d;
+            color: #c9adff;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        main {
+            padding: clamp(28px, 6vw, 55px);
+            border: 1px solid #292936;
+            border-radius: 22px;
+            background: linear-gradient(145deg, #1b1925, #111117);
+            box-shadow: 0 25px 90px #0008;
+        }
+
+        .eyebrow {
+            color: #b99bff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 17px 0;
+            font-size: clamp(40px, 8vw, 65px);
+            line-height: 1.05;
+            letter-spacing: -2px;
+        }
+
+        .subtitle {
+            max-width: 550px;
+            margin-bottom: 30px;
+            color: #c8c3d2;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .warning {
+            margin: 25px 0;
+            padding: 20px;
+            border: 1px solid #59416e;
+            border-radius: 14px;
+            background: #241b30;
+        }
+
+        .warning strong {
+            display: block;
+            margin-bottom: 8px;
+            color: #d7c5ff;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .warning p {
+            color: #e5dff0;
+            line-height: 1.6;
+        }
+
+        .download {
+            display: block;
+            width: 100%;
+            padding: 17px;
+            border-radius: 12px;
+            background: linear-gradient(110deg, #8753ef, #a16bff);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 800;
+            transition: 0.2s;
+            box-shadow: 0 8px 28px #8b5cf64a;
+        }
+
+        .download:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.12);
+        }
+
+        .meta {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+            margin-top: 15px;
+            color: #9994a7;
+            font-size: 11px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 13px;
+            margin-top: 25px;
+        }
+
+        .feature {
+            padding: 18px;
+            border: 1px solid #292936;
+            border-radius: 13px;
+            background: #121219;
+        }
+
+        .feature h3 {
+            margin-bottom: 7px;
+            font-size: 14px;
+        }
+
+        .feature p {
+            color: #aaa6b8;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 22px 4px;
+            color: #777384;
+            font-size: 11px;
+        }
+
+        footer a {
+            color: #aaa2bb;
+            text-decoration: none;
+        }
+
+        @media (max-width: 550px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="brand">
+            <div class="logo">M</div>
+            MEAKZ LABS
+        </div>
+
+        <div class="version">UNOFFICIAL RELEASE · V1.0</div>
+    </header>
+
+    <main>
+
+        <div class="eyebrow">
+            A highly specialised piece of software
+        </div>
+
+        <h1>
+            Aiden's Animal<br>
+            Sniper™
+        </h1>
+
+        <p class="subtitle">
+            A controller utility made for one person,
+            one purpose, and absolutely no concern
+            for personal hygiene.
+        </p>
+
+        <div class="warning">
+            <strong>⚠ OFFICIAL STINK WARNING</strong>
+
+            <p>
+                This software is exclusively intended for Aiden —
+                <b>the really stinky one.</b>
+                If you are not Aiden, please leave immediately.
+                Your nose will thank you.
+            </p>
+        </div>
+
+        <a
+            class="download"
+            href="https://github.com/meakzreal/Aiden-Animal-Sniper/releases/latest/download/MeakzController.exe"
+        >
+            ↓ &nbsp; DOWNLOAD FOR WINDOWS
+        </a>
+
+        <div class="meta">
+            <span>Windows 10 / 11</span>
+            <span>64-bit</span>
+            <span>Free download</span>
+            <span>Smell rating: questionable</span>
+        </div>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>🎮 Controller support</h3>
+                <p>
+                    Designed to work with a connected controller
+                    and a virtual Xbox controller.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>🧪 Built for testing</h3>
+                <p>
+                    Adjustable trigger timing and settings,
+                    depending on your setup.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <span>© Meakz Labs · Made as a joke. Don't be weird.</span>
+
+        <a href="https://github.com/meakzreal/Aiden-Animal-Sniper">
+            View source on GitHub ↗
+        </a>
+    </footer>
+
+</div>
+
+</body>
+</html>
